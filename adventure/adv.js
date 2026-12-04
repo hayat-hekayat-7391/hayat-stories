@@ -92,4 +92,4 @@ home();if('serviceWorker' in navigator&&0)navigator.serviceWorker.register('../s
 
 const TALK=[[['اسمك','اسمي','انتي مين','انت مين'],'tk01','انا زكزك الثعلب'],[['ازيك','عامله ايه','عامل ايه'],'tk02','انا كويس'],[['بحبك','حبيبي'],'tk03','وانا كمان'],[['حدوته','حكايه','احكي'],'tk04','هحكيلك حدوته'],[['نجمه'],'tk05','النجمه'],[['فيل','اسد','قرد','حيوان'],'tk06','حيوانات'],[['رقم','عد','حساب'],'tk07','نعد'],[['شكرا'],'tk08','العفو'],[['باي','سلام','مع السلامه'],'tk09','سلام']];
 function talk(){au&&au.pause();app.innerHTML=`<div class="scr">${header()}<h1 class="title">اتكلمي مع زكزك 🦊</h1><div class="hero">${CH.fox(1.5)}</div><div class="sub" id="tx">دوسي على الميكروفون وقولي أي حاجة</div>${micBtn()}</div>`;
-const h=alts=>{showHeard(alts);const t=TALK.find(x=>hears(alts,x[0]));$('#tx').textContent=t?t[2]:'مفهمتش، قوليها تاني!';play(t?t[1]:'m_again',()=>autoListen(h))};setMic(h);autoListen(h)}
+const h=alts=>{showHeard(alts);const t=TALK.find(x=>hears(alts,x[0]));$('#tx').textContent=t?t[2]:'مفهمتش، قوليها تاني!';play(t?t[1]:'tk10',()=>autoListen(h))};setMic(h);autoListen(h)}
