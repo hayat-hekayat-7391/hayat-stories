@@ -1,0 +1,56 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
+html,body{margin:0;height:100%;font-family:"Segoe UI",Tahoma,sans-serif;background:#1b1464;color:#fff;overflow-x:hidden}
+#app{min-height:100%;max-width:520px;margin:auto;position:relative}
+.scr{min-height:100vh;padding:14px 14px 40px;background:var(--bg,linear-gradient(#1b1464,#5b2a86 60%,#ff7e5f));position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pill{background:rgba(255,255,255,.18);backdrop-filter:blur(6px);border-radius:30px;padding:8px 16px;font-weight:700;font-size:18px}
+.btn{border:0;border-radius:26px;font-size:22px;font-weight:800;padding:16px 26px;color:#fff;background:linear-gradient(#ff9a3c,#ff5e62);box-shadow:0 6px 0 #b83a3a,0 10px 18px rgba(0,0,0,.3);cursor:pointer;transition:transform .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #b83a3a}
+.btn.g{background:linear-gradient(#4de39a,#12a870);box-shadow:0 6px 0 #0b7a50,0 10px 18px rgba(0,0,0,.3)}
+.btn.b{background:linear-gradient(#5cc8ff,#3a6df0);box-shadow:0 6px 0 #2447a8,0 10px 18px rgba(0,0,0,.3)}
+.title{font-size:34px;text-align:center;margin:12px 0 4px;text-shadow:0 3px 10px rgba(0,0,0,.4)}
+.sub{text-align:center;opacity:.9;margin-bottom:10px}
+.hero{height:230px;display:flex;justify-content:center;align-items:flex-end;gap:6px;position:relative}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.card{border-radius:26px;padding:18px 10px;text-align:center;font-weight:800;font-size:20px;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.3);cursor:pointer}
+.card .big{font-size:48px;display:block}
+.map{position:relative;margin-top:12px}
+.node{position:absolute;width:64px;height:64px;margin:-32px;border-radius:50%;border:4px solid #fff;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;cursor:pointer;background:linear-gradient(#ffd54a,#ff9800);color:#4a2a00;box-shadow:0 6px 14px rgba(0,0,0,.35)}
+.node.lock{background:#6b5b95;color:#bbb;border-color:#9c8fc0}
+.node.cur{animation:pulse 1s infinite alternate}
+.node small{position:absolute;bottom:-18px;font-size:13px;white-space:nowrap}
+.world{margin:18px 0 6px;text-align:center;font-size:22px;font-weight:900;background:rgba(0,0,0,.25);border-radius:20px;padding:8px}
+@keyframes pulse{to{transform:scale(1.15)}}
+.q{font-size:26px;text-align:center;margin:14px 0;font-weight:800}
+.stage{min-height:120px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;font-size:44px;margin:8px 0}
+.stage span{display:inline-block;animation:bob 1.4s ease-in-out infinite}
+.stage span:nth-child(2n){animation-delay:.3s}.stage span:nth-child(3n){animation-delay:.6s}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
+.opt{border:0;border-radius:28px;min-height:96px;font-size:44px;font-weight:900;color:#fff;box-shadow:0 7px 0 rgba(0,0,0,.3);cursor:pointer;display:flex;align-items:center;justify-content:center;text-shadow:0 2px 4px rgba(0,0,0,.3)}
+.opt:active{transform:translateY(4px)}
+.opt.ok{outline:6px solid #fff;animation:pop .4s}.opt.no{animation:shake .4s;opacity:.5}
+.prog{height:14px;background:rgba(255,255,255,.2);border-radius:10px;overflow:hidden;margin:10px 0}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,#ffd54a,#ff9800);transition:width .4s}
+.say{background:#fff;color:#2b1a4a;border-radius:22px;padding:14px 16px;font-size:21px;line-height:1.7;margin:10px 0;font-weight:600;box-shadow:0 6px 14px rgba(0,0,0,.25);min-height:120px}
+.ch{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.mc{aspect-ratio:1;border-radius:18px;font-size:38px;display:flex;align-items:center;justify-content:center;background:linear-gradient(#8e6cff,#5a3fd0);box-shadow:0 5px 0 #33238c;cursor:pointer}
+.mc.up{background:#fff}.mc.done{background:#b6f5c8}
+.scene{border-radius:28px;height:240px;position:relative;overflow:hidden;box-shadow:inset 0 0 40px rgba(0,0,0,.35),0 8px 20px rgba(0,0,0,.35)}
+.scene svg{position:absolute;bottom:0;cursor:pointer}
+.star{position:absolute;color:#fff;animation:tw 2s infinite alternate}
+.conf{position:fixed;top:-20px;font-size:28px;animation:fall 2.2s linear forwards;pointer-events:none;z-index:9}
+.stick{font-size:44px;filter:grayscale(1) opacity(.3)}.stick.on{filter:none}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes pop{50%{transform:scale(1.12)}}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+@keyframes tw{from{opacity:.2}to{opacity:1}}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+@keyframes wag{50%{transform:rotate(14deg)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@keyframes fly{50%{transform:translateY(-14px) rotate(-3deg)}}
+@keyframes hop{40%{transform:translateY(-34px)}}
+.wag{transform-origin:20% 80%;animation:wag 1s infinite}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+.fly{animation:fly 2s infinite}.hop{animation:hop .6s}
+.sw{transform-origin:50% 100%;animation:fly 1.2s infinite}
