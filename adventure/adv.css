@@ -54,3 +54,4 @@ html,body{margin:0;height:100%;font-family:"Segoe UI",Tahoma,sans-serif;backgrou
 .eye{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
 .fly{animation:fly 2s infinite}.hop{animation:hop .6s}
 .sw{transform-origin:50% 100%;animation:fly 1.2s infinite}
+.scene>div{width:max-content;direction:ltr}
