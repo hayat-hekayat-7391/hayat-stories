@@ -37,7 +37,7 @@ html,body{margin:0;height:100%;font-family:"Segoe UI",Tahoma,sans-serif;backgrou
 .mc{aspect-ratio:1;border-radius:18px;font-size:38px;display:flex;align-items:center;justify-content:center;background:linear-gradient(#8e6cff,#5a3fd0);box-shadow:0 5px 0 #33238c;cursor:pointer}
 .mc.up{background:#fff}.mc.done{background:#b6f5c8}
 .scene{border-radius:28px;height:240px;position:relative;overflow:hidden;box-shadow:inset 0 0 40px rgba(0,0,0,.35),0 8px 20px rgba(0,0,0,.35)}
-.scene svg{position:absolute;bottom:0;cursor:pointer}
+.scene svg{cursor:pointer;display:block}
 .star{position:absolute;color:#fff;animation:tw 2s infinite alternate}
 .conf{position:fixed;top:-20px;font-size:28px;animation:fall 2.2s linear forwards;pointer-events:none;z-index:9}
 .stick{font-size:44px;filter:grayscale(1) opacity(.3)}.stick.on{filter:none}
